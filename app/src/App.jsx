@@ -5,31 +5,67 @@ import './App.css'
 
 // The possible statuses an application can be in.
 // The filter buttons and the form dropdown both use this list.
-export const STATUSES = ['Applied', 'Interviewing', 'Offer', 'Rejected']
+export const STATUSES = ['Saved', 'Applied', 'Interviewing', 'Offer', 'Rejected']
 
 // The key our data is saved under in the browser's localStorage.
 const STORAGE_KEY = 'job-applications'
 
-// Sample entries shown the very first time the app opens, so the page
-// is not empty. Delete them from the UI, or remove the array below to
-// start with a completely empty tracker.
+// Entries shown the very first time the app opens, so the page is not empty:
+// the roles being targeted plus the applications already sent. They are normal
+// rows: edit or delete them from the UI like any other.
 const SAMPLE_APPLICATIONS = [
   {
     id: 'sample-1',
-    company: 'Example Tech',
-    role: 'Frontend Intern',
-    link: 'https://example.com/jobs/1',
-    status: 'Applied',
-    followUp: '2026-12-01',
+    company: 'PwC ETIC',
+    role: 'Full Stack Developer (Graduate Program)',
+    link: 'https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/ETIC--Full-stack-Developer----Graduate-Program_754567WD',
+    status: 'Saved',
+    followUp: '2026-12-20',
     createdAt: Date.now(),
   },
   {
     id: 'sample-2',
-    company: 'Startup Hub',
-    role: 'Junior Web Developer',
+    company: 'IQVIA',
+    role: 'MERN Full Stack Developer',
+    link: 'https://eg.jobiglo.com/job-mern-full-stack-developer-j-6b1a17ff8e54e2f8c204afb8',
+    status: 'Saved',
+    followUp: '2026-12-20',
+    createdAt: Date.now(),
+  },
+  {
+    id: 'sample-3',
+    company: 'Systems Limited',
+    role: 'Junior Frontend Angular Developer',
+    link: 'https://techny.dev/jobs/junior-frontend-angular-developer-systems-limited-egypt-b567e9',
+    status: 'Saved',
+    followUp: '2026-12-22',
+    createdAt: Date.now(),
+  },
+  {
+    id: 'sample-4',
+    company: 'iSharp',
+    role: 'Software Developer Internship',
     link: '',
-    status: 'Interviewing',
-    followUp: '2026-11-30',
+    status: 'Applied',
+    followUp: '2026-12-08',
+    createdAt: Date.now(),
+  },
+  {
+    id: 'sample-5',
+    company: 'Pelcro',
+    role: 'Junior Frontend Developer',
+    link: '',
+    status: 'Applied',
+    followUp: '2026-12-11',
+    createdAt: Date.now(),
+  },
+  {
+    id: 'sample-6',
+    company: 'Hunt ERP',
+    role: 'Student Internship',
+    link: '',
+    status: 'Applied',
+    followUp: '2026-12-04',
     createdAt: Date.now(),
   },
 ]
@@ -131,4 +167,4 @@ export default function App() {
       />
     </div>
   )
-}
+  }
